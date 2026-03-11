@@ -1,0 +1,948 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haley Greer - Portfolio &amp; Q&amp;A</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap');
+        
+        @keyframes slideUp {
+            0% { opacity: 0; transform: translateY(40px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes messageSlideIn {
+            0% { opacity: 0; transform: translateY(10px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .chat-message {
+            animation: messageSlideIn 0.3s ease-out forwards;
+        }
+
+        .typing-dot {
+            animation: typingBounce 1.4s infinite ease-in-out both;
+        }
+        .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+        .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+        
+        @keyframes typingBounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+
+        /* Hide scrollbar for clean chat UI */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* Accordion transition */
+        .accordion-content {
+            transition: max-height 0.4s ease, opacity 0.4s ease, padding 0.4s ease;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen selection:bg-[#CAE4DB]/50 selection:text-[#00303F] text-[#00303F] bg-white w-full" style="font-family: 'Geist', sans-serif; animation: slideUp 0.8s ease-in 1 forwards;">
+
+    <!-- Navigation / Logo -->
+    <header class="md:px-12 flex sticky bg-white/80 w-full z-50 border-[#CAE4DB]/40 border-b pt-8 pr-6 pb-8 pl-6 top-0 backdrop-blur-md items-center justify-between">
+        <div class="text-sm font-medium tracking-tighter uppercase text-[#00303F] flex items-center gap-2">
+            <span class="w-2 h-2 rounded-sm bg-[#DCAE1D] inline-block"></span>
+            HG
+        </div>
+        <nav class="flex items-center gap-6">
+            <button onclick="switchTab('portfolio')" class="uppercase transition-colors duration-200 text-xs font-semibold text-[#00303F] tracking-wide" id="nav-portfolio">Portfolio / CV</button>
+            <button onclick="switchTab('qa')" class="hover:text-[#00303F] uppercase transition-colors duration-200 text-xs font-medium text-[#7A9D96] tracking-wide" id="nav-qa">Q&amp;A</button>
+        </nav>
+    </header>
+
+    <!-- Main Content Layout: Portfolio View -->
+    <main id="portfolio-view" class="md:px-12 md:py-24 flex flex-col w-full max-w-4xl mr-auto ml-auto pt-16 pr-6 pb-16 pl-6 gap-x-24 gap-y-24 transition-opacity duration-300">
+
+        <!-- Hero Section -->
+        <section class="flex flex-col gap-8">
+            <div class="flex flex-col gap-3">
+                <h1 class="text-5xl md:text-6xl font-semibold tracking-tighter text-[#00303F]">Haley Greer</h1>
+                <p class="text-xl md:text-2xl font-normal tracking-tight text-[#7A9D96] max-w-2xl">
+                    PhD Candidate in Rhetoric and Professional Communication. Exploring Learner Experience Design &amp; AI Technologies.
+                </p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-4 md:gap-8 mt-2">
+                <div class="flex items-center gap-2 text-sm font-medium text-[#00303F]">
+                    <iconify-icon icon="solar:map-point-linear" class="text-lg text-[#DCAE1D]"></iconify-icon>
+                    Ankeny, IA 50021
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-[#00303F]">
+                    <iconify-icon icon="solar:phone-linear" class="text-lg text-[#DCAE1D]"></iconify-icon>
+                    (774)-286-0077
+                </div>
+                <a href="mailto:hgreer@iastate.edu" class="flex items-center gap-2 text-sm font-medium text-[#00303F] hover:text-[#7A9D96] transition-colors duration-200">
+                    <iconify-icon icon="solar:letter-linear" class="text-lg text-[#DCAE1D]"></iconify-icon>
+                    hgreer@iastate.edu
+                </a>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="flex flex-col gap-8 border-t border-[#CAE4DB]/40 pt-16">
+            <h2 class="text-3xl font-medium tracking-tight text-[#00303F] flex items-center gap-3">
+                <iconify-icon icon="solar:diploma-linear" class="text-2xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                Education
+            </h2>
+            
+            <div class="flex flex-col gap-12">
+                <!-- ISU -->
+                <div class="flex flex-col md:flex-row gap-2 md:gap-12 md:justify-between group">
+                    <div class="flex flex-col gap-1 md:w-1/4 shrink-0">
+                        <span class="text-sm font-medium text-[#7A9D96]">2023 — Present</span>
+                        <span class="text-sm font-medium text-[#00303F]">Ames, IA</span>
+                    </div>
+                    <div class="flex flex-col gap-2 w-full">
+                        <h3 class="text-xl font-medium text-[#00303F] tracking-tight">Iowa State University</h3>
+                        <p class="text-base font-normal text-[#00303F]">PhD Rhetoric and Professional Communication</p>
+                        <div class="mt-2 p-4 bg-[#CAE4DB]/10 rounded-lg border border-[#CAE4DB]/30">
+                            <p class="text-sm font-medium text-[#7A9D96] mb-1">Dissertation Topic</p>
+                            <p class="text-sm font-normal text-[#00303F] leading-relaxed">Learner Experience Design (LXD) Approaches to Student Support AI Technologies</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SDSU -->
+                <div class="flex flex-col md:flex-row gap-2 md:gap-12 md:justify-between">
+                    <div class="flex flex-col gap-1 md:w-1/4 shrink-0">
+                        <span class="text-sm font-medium text-[#7A9D96]">2020 — 2022</span>
+                        <span class="text-sm font-medium text-[#00303F]">Brookings, SD</span>
+                    </div>
+                    <div class="flex flex-col gap-2 w-full">
+                        <h3 class="text-xl font-medium text-[#00303F] tracking-tight">South Dakota State University</h3>
+                        <p class="text-base font-normal text-[#00303F]">MA English</p>
+                        <p class="text-sm font-normal text-[#7A9D96] flex items-center gap-2 mt-1">
+                            <iconify-icon icon="solar:basketball-linear" class="text-lg"></iconify-icon>
+                            Fully funded women’s basketball D1 student-athlete
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Colgate -->
+                <div class="flex flex-col md:flex-row gap-2 md:gap-12 md:justify-between">
+                    <div class="flex flex-col gap-1 md:w-1/4 shrink-0">
+                        <span class="text-sm font-medium text-[#7A9D96]">2016 — 2020</span>
+                        <span class="text-sm font-medium text-[#00303F]">Hamilton, NY</span>
+                    </div>
+                    <div class="flex flex-col gap-2 w-full">
+                        <h3 class="text-xl font-medium tracking-tight text-[#00303F]">Colgate University</h3>
+                        <div class="flex flex-col gap-1">
+                            <p class="text-base font-normal text-[#00303F]">BA Sociology</p>
+                            <p class="text-base font-normal text-[#00303F]">BA English</p>
+                        </div>
+                        <p class="text-sm font-normal text-[#7A9D96] flex items-center gap-2 mt-1">
+                            <iconify-icon icon="solar:basketball-linear" class="text-lg"></iconify-icon>
+                            Fully funded women’s basketball D1 student-athlete
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Interests -->
+        <section class="flex flex-col gap-8 border-t border-[#CAE4DB]/40 pt-16">
+            <h2 class="text-3xl font-medium tracking-tight text-[#00303F] flex items-center gap-3">
+                <iconify-icon icon="solar:lightbulb-minimalistic-linear" class="text-2xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                Research &amp; Teaching Interests
+            </h2>
+            <div class="flex flex-wrap gap-3">
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Business Communication</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Writing Composition</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">AI and Writing</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">UX design for student support</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">AI ethics in education</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Educational Technology</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">AI literacies</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Human-centered design</span>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="flex flex-col gap-8 border-t border-[#CAE4DB]/40 pt-16">
+            <h2 class="text-3xl font-medium tracking-tight text-[#00303F] flex items-center gap-3">
+                <iconify-icon icon="solar:case-linear" class="text-2xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                Experience
+            </h2>
+            
+            <div class="flex flex-col gap-16">
+                
+                <!-- ISU Research Assistant -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 border-b border-[#CAE4DB]/20 pb-2">
+                        <div class="flex flex-col">
+                            <h3 class="text-lg font-medium tracking-tight text-[#00303F]">Iowa State University</h3>
+                            <p class="text-base font-medium text-[#7A9D96]">Research Assistant / Guest Lecturer</p>
+                        </div>
+                        <span class="text-sm font-medium text-[#DCAE1D] bg-[#DCAE1D]/10 px-3 py-1 rounded-full w-fit shrink-0">Spring 2026</span>
+                    </div>
+                    <p class="text-sm font-normal text-[#00303F] leading-relaxed">Instructor on Record - Abram Anders<br>ENGL/SPCM 5920C: AI in Professional Communication</p>
+                </div>
+
+                <!-- Columbia -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 border-b border-[#CAE4DB]/20 pb-2">
+                        <div class="flex flex-col">
+                            <h3 class="text-lg font-medium tracking-tight text-[#00303F]">Columbia University</h3>
+                            <p class="text-base font-medium text-[#7A9D96]">Pre-College Instructor</p>
+                        </div>
+                        <span class="text-sm font-medium text-[#DCAE1D] bg-[#DCAE1D]/10 px-3 py-1 rounded-full w-fit shrink-0">Summer 2026</span>
+                    </div>
+                    <p class="text-sm font-normal text-[#00303F] leading-relaxed">Technologies of Influence: Harnessing the Power of A.I. for Persuasion</p>
+                </div>
+
+                <!-- ISU Grad Research Assistant -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 border-b border-[#CAE4DB]/20 pb-2">
+                        <div class="flex flex-col">
+                            <h3 class="text-lg font-medium tracking-tight text-[#00303F]">Iowa State University</h3>
+                            <p class="text-base font-medium text-[#7A9D96]">Graduate Research Assistant (under Dr. Abram Anders)</p>
+                        </div>
+                        <span class="text-sm font-medium text-[#DCAE1D] bg-[#DCAE1D]/10 px-3 py-1 rounded-full w-fit shrink-0">Jan 2025 — Present</span>
+                    </div>
+                    <ul class="flex flex-col gap-3 mt-2 pl-2">
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Co-facilitated lectures and workshops that surround AI literacies and innovation
+                        </li>
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Developed materials, tools, and resources to aid in AI-assisted pedagogical practices
+                        </li>
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Researched implications of AI within higher education that maintain a student-centered approach and ethical standards
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- ISU Instructor of Record -->
+                <div class="flex flex-col gap-6">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 border-b border-[#CAE4DB]/20 pb-2">
+                        <div class="flex flex-col">
+                            <h3 class="text-lg font-medium tracking-tight text-[#00303F]">Iowa State University</h3>
+                            <p class="text-base font-medium text-[#7A9D96]">Instructor of Record</p>
+                        </div>
+                        <span class="text-sm font-medium text-[#DCAE1D] bg-[#DCAE1D]/10 px-3 py-1 rounded-full w-fit shrink-0">2023 — Present</span>
+                    </div>
+                    
+                    <div class="flex flex-col gap-8 pl-4 border-l border-[#CAE4DB]/30">
+                        <div class="flex flex-col gap-3 relative">
+                            <div class="absolute -left-[17px] top-2 w-2 h-2 rounded-full border border-[#CAE4DB] bg-white"></div>
+                            <h4 class="text-base font-medium text-[#00303F]">ENGL 150: Critical Thinking and Communication</h4>
+                            <ul class="flex flex-col gap-2 pl-2">
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Reviewed all structures of writing: analytical, critical, expository, and personal
+                                </li>
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Developed students’ critical thinking and rhetorical awareness by teaching strategies for audience analysis, ethical use of sources, and construction of persuasive, well-organized arguments across genres and media.
+                                </li>
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Guided students through process-based composition practices, including brainstorming, drafting, peer review, and revision, while fostering reflection
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="flex flex-col gap-3 relative">
+                            <div class="absolute -left-[17px] top-2 w-2 h-2 rounded-full border border-[#CAE4DB] bg-white"></div>
+                            <h4 class="text-base font-medium text-[#00303F]">ENGL 250: Written, Oral, Visual, and Electronic Composition (Online and In-person)</h4>
+                            <ul class="flex flex-col gap-2 pl-2">
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Presented and workshopped research methods, implementing first and secondhand resources
+                                </li>
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Facilitated engaging instruction in multimodal communication: oral, visual, electronic, and written
+                                </li>
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Prepared students to communicate effectively in academic, professional, and civic contexts by emphasizing audience awareness, purpose, and rhetorical flexibility across multiple modes.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="flex flex-col gap-3 relative">
+                            <div class="absolute -left-[17px] top-2 w-2 h-2 rounded-full border border-[#CAE4DB] bg-white"></div>
+                            <h4 class="text-base font-medium text-[#00303F]">ENGL 3200: Business Communication (Online and In-person)</h4>
+                            <ul class="flex flex-col gap-2 pl-2">
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Reworked major team assignments to use AI to enhance collaboration, including creating a custom GPT for the Team Charter assignment
+                                </li>
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Taught AI Literacies to center student agency in the prompting process by implementing structured prompting techniques to scaffold LLM learning.
+                                </li>
+                                <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                                    <span class="text-[#7A9D96]">-</span> Utilized Microsoft Teams 'Speaker Coach' to provide AI automated feedback on oral presentation skills, building mastery and confidence in professional communication
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- St. John’s Preparatory School -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 border-b border-[#CAE4DB]/20 pb-2">
+                        <div class="flex flex-col">
+                            <h3 class="text-lg font-medium tracking-tight text-[#00303F]">St. John’s Preparatory School</h3>
+                            <p class="text-base font-medium text-[#7A9D96]">Educator</p>
+                        </div>
+                        <span class="text-sm font-medium text-[#DCAE1D] bg-[#DCAE1D]/10 px-3 py-1 rounded-full w-fit shrink-0">2022 — 2023</span>
+                    </div>
+                    <p class="text-sm font-medium text-[#00303F] leading-relaxed">Taught five classes including College English: Writing and Rhetoric, College English: American Literature, and Senior World Literature</p>
+                    <ul class="flex flex-col gap-3 mt-1 pl-2">
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Managed the College English program, working in cooperation with St. John’s University
+                        </li>
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Designed curriculum to accommodate various levels of education impacted by COVID-19
+                        </li>
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Effectively bridged the gap of high school to college by providing students the tools to analyze rhetorical structures and develop an argument through modes of persuasion and research
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- SDSU Instructor -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 border-b border-[#CAE4DB]/20 pb-2">
+                        <div class="flex flex-col">
+                            <h3 class="text-lg font-medium tracking-tight text-[#00303F]">South Dakota State University</h3>
+                            <p class="text-base font-medium text-[#7A9D96]">Instructor of Record</p>
+                        </div>
+                        <span class="text-sm font-medium text-[#DCAE1D] bg-[#DCAE1D]/10 px-3 py-1 rounded-full w-fit shrink-0">2021 — 2022</span>
+                    </div>
+                    <p class="text-sm font-medium text-[#00303F] leading-relaxed">Independently taught college composition and analytical reading courses to first- and second-year students:</p>
+                    <ul class="flex flex-col gap-3 mt-1 pl-2">
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Reviewed all structures of writing: analytical, critical, expository, and personal
+                        </li>
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Presented and workshopped research methods, implementing first and secondhand resources.
+                        </li>
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Analyzed texts and practiced critical thinking skills.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- SDSU Writing Center Tutor -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 border-b border-[#CAE4DB]/20 pb-2">
+                        <div class="flex flex-col">
+                            <h3 class="text-lg font-medium tracking-tight text-[#00303F]">South Dakota State Writing Center</h3>
+                            <p class="text-base font-medium text-[#7A9D96]">Tutor</p>
+                        </div>
+                        <span class="text-sm font-medium text-[#DCAE1D] bg-[#DCAE1D]/10 px-3 py-1 rounded-full w-fit shrink-0">2021 — 2022</span>
+                    </div>
+                    <ul class="flex flex-col gap-3 mt-1 pl-2">
+                        <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] text-lg leading-none">•</span>
+                            Provided one-on-one instruction to both undergraduate and graduate students across a myriad of subjects
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Conference Presentations -->
+        <section class="flex flex-col gap-8 border-t border-[#CAE4DB]/40 pt-16">
+            <h2 class="text-3xl font-medium tracking-tight text-[#00303F] flex items-center gap-3">
+                <iconify-icon icon="solar:presentation-linear" class="text-2xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                Conference Presentations
+            </h2>
+            <ul class="flex flex-col gap-5">
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Greer, H. (2025, Nov.) Beyond the Game: Exploring Communication Strategies in Academic Advising for Student-Athletes. National Communication Association 111th Annual Convention. Denver, CO.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Anders, A., Holmes, R., and Greer, H. (2025, Oct). Bridging the Imagination Gap: Using AI-Assisted Creative Collaboration Techniques to Promote Innovation. 90th Annual Association for Business Communication Conference. Long Beach, CA.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Anders, A., Holmes, R., and Greer, H. (2025, Aug.) Promoting Innovation Capacities: An Interdisciplinary, Human-Centered 'Applied AI Challenge'. International Symposium on Academic Makerspaces. Berkeley, CA.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Greer, H. (2024, Apr.) Basketball and Bodies: the Pressures to perform Femininity in a Masculine-Dominated World of Sport. Women's and Gender Studies Student Conference, Iowa State University. Ames, IA.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Awards and Honors -->
+        <section class="flex flex-col gap-8 border-t border-[#CAE4DB]/40 pt-16">
+            <h2 class="text-3xl font-medium tracking-tight text-[#00303F] flex items-center gap-3">
+                <iconify-icon icon="solar:star-linear" class="text-2xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                Awards &amp; Honors
+            </h2>
+            <ul class="flex flex-col gap-5">
+                <li class="flex flex-col gap-2 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <div class="flex gap-4">
+                        <span class="text-[#DCAE1D] mt-0.5">•</span>
+                        <span>Cyclone Student-Athlete/Faculty Program, Women’s Golf, Pammy Chookaew, Iowa State University, Fall 2025.</span>
+                    </div>
+                    <ul class="pl-8 flex flex-col gap-2">
+                        <li class="flex gap-3 text-sm text-[#7A9D96]">
+                            <span>◦</span>
+                            Faculty and staff are chosen by student-athletes in recognition of their positive influence on the student-athlete’s academic journey.
+                        </li>
+                    </ul>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#DCAE1D] mt-0.5">•</span>
+                    <span>Cyclone Student-Athlete/Faculty Program, Women’s Golf, Karisa Chul-Ak-Sorn, Iowa State University, Fall 2025.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#DCAE1D] mt-0.5">•</span>
+                    <span>Freda Huncke Endowment Graduate Teaching Fellowship, Iowa State University, 2023.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#DCAE1D] mt-0.5">•</span>
+                    <span>Manuscript Reviewer, National Communication Association Conference, 2025. Specialized in reviewing papers for the Communication and the Future Division.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#DCAE1D] mt-0.5">•</span>
+                    <span>$500 English Department Graduate Student Research Grant, Iowa State University, Fall 2025.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#DCAE1D] mt-0.5">•</span>
+                    <span>$350 Rhetoric and Professional Communication Graduate Student Research Grant, Iowa State University, Fall 2025.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#DCAE1D] mt-0.5">•</span>
+                    <span>$250 Graduate and Professional Student Senate Professional Advancement Grant Iowa State University, Fall 2025.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#DCAE1D] mt-0.5">•</span>
+                    <span>$2,500 Microgrant, Sullivan Family Ideator Program, National Science Foundation Regional I-Corps Program, Summer 2025.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Applied AI Expertise -->
+        <section class="flex flex-col gap-8 border-t border-[#CAE4DB]/40 pt-16">
+            <h2 class="text-3xl font-medium tracking-tight text-[#00303F] flex items-center gap-3">
+                <iconify-icon icon="solar:cpu-linear" class="text-2xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                Applied AI Expertise
+            </h2>
+            
+            <div class="flex flex-col gap-8">
+                <!-- Project 1 -->
+                <div class="flex flex-col gap-4 border border-[#CAE4DB]/40 rounded-xl p-6 shadow-[0_2px_10px_-4px_rgba(202,228,219,0.5)] bg-white">
+                    <div class="flex flex-col gap-1">
+                        <h3 class="text-base font-medium text-[#00303F]">“Start Something and Change the World: Applied AI Challenge”</h3>
+                        <p class="text-sm font-medium text-[#7A9D96]">Student Innovation Center, Iowa State University | Feb 20 - Mar 6, 2025</p>
+                    </div>
+                    <ul class="flex flex-col gap-3 pl-1">
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Co-designed and facilitated a design hackathon guiding 12 interdisciplinary teams comprising of 35 students across all six undergraduate colleges and the Graduate College of Iowa State University in developing human-centered solutions using applied AI technologies</span>
+                        </li>
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Developed and delivered comprehensive training on structured prompt techniques (TRACI framework), image generation, as well as provided individual mentoring sessions</span>
+                        </li>
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Program assessment revealed measurable gains in participants' creative self-efficacy and psychological capital, with multiple teams developing award-winning solutions for accessibility, creative expression, and community needs</span>
+                        </li>
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Distributed $6,000 in scholarship awards recognizing excellence in innovation, social impact, and creative vision</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="flex flex-col gap-4 border border-[#CAE4DB]/40 rounded-xl p-6 shadow-[0_2px_10px_-4px_rgba(202,228,219,0.5)] bg-white">
+                    <div class="flex flex-col gap-1">
+                        <h3 class="text-base font-medium text-[#00303F]">“How to use Generative AI to Support Responsible and Effective Learning”</h3>
+                        <p class="text-sm font-medium text-[#7A9D96]">First Scholars, Iowa State University | February 2025</p>
+                    </div>
+                    <ul class="flex flex-col gap-3 pl-1">
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Designed and facilitated an interactive workshop for first-generation college students to teach how to use Large Language Models on ethical applications of Large Language Models in academic environments</span>
+                        </li>
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Crafted structured tutoring prompts and guided students through a hands-on activity allowing them to get individualized support from AI tools in their area of study</span>
+                        </li>
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Designed an innovative "What's for Dinner?" metaphorical exercise that translated complex AI concepts into accessible, practical understanding for diverse student backgrounds</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="flex flex-col gap-4 border border-[#CAE4DB]/40 rounded-xl p-6 shadow-[0_2px_10px_-4px_rgba(202,228,219,0.5)] bg-white">
+                    <div class="flex flex-col gap-1">
+                        <h3 class="text-base font-medium text-[#00303F]">“Leveraging AI within Non-Profit Organizations”</h3>
+                        <p class="text-sm font-medium text-[#7A9D96]">United Way of Story County, Ames, Iowa | In Progress</p>
+                    </div>
+                    <ul class="flex flex-col gap-3 pl-1">
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Working with United Way of Story County to create lectures and ongoing education for their non-profit organizations</span>
+                        </li>
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Instruction includes ethical AI integration, AI literacy, and hands-on prompting and context strategies</span>
+                        </li>
+                        <li class="flex gap-3 text-sm font-normal text-[#00303F] leading-relaxed">
+                            <span class="text-[#DCAE1D] mt-0.5">›</span>
+                            <span>Study measures technology perceived usefulness and perceived ease of use with Technology Acceptance Model (TAM)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Activities -->
+        <section class="flex flex-col gap-8 border-t border-[#CAE4DB]/40 pt-16">
+            <h2 class="text-3xl font-medium tracking-tight text-[#00303F] flex items-center gap-3">
+                <iconify-icon icon="solar:users-group-two-rounded-linear" class="text-2xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                Professional Activities
+            </h2>
+            <ul class="flex flex-col gap-6">
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Assistant Editor, “The Interdisciplinary Journal for Research on Pedagogy and Learning Design,” South Dakota State University, December 2025-Present.</span>
+                </li>
+                
+                <li class="flex flex-col gap-2 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <div class="flex gap-4">
+                        <span class="text-[#7A9D96] mt-0.5">•</span>
+                        <span>"Hands-on Tutorial on Agentic AI," Translational AI Center, Iowa State University, September 26, 2025.</span>
+                    </div>
+                    <ul class="pl-8 flex flex-col gap-2">
+                        <li class="flex gap-3 text-sm text-[#00303F]">
+                            <span class="text-[#DCAE1D]">◦</span>
+                            Completed an intensive 8-hour hands-on workshop focused on building autonomous AI agents and understanding agentic AI systems
+                        </li>
+                        <li class="flex gap-3 text-sm text-[#00303F]">
+                            <span class="text-[#DCAE1D]">◦</span>
+                            Gained practical experience with OpenAI and Claude APIs, implementing function calling and tool integration for interactive AI systems
+                        </li>
+                        <li class="flex gap-3 text-sm text-[#00303F]">
+                            <span class="text-[#DCAE1D]">◦</span>
+                            Explored Model Context Protocol (MCP) for standardized agent communication patterns and interoperable system design
+                        </li>
+                        <li class="flex gap-3 text-sm text-[#00303F]">
+                            <span class="text-[#DCAE1D]">◦</span>
+                            Participated in collaborative breakout sessions designing agent architectures for real-world applications in manufacturing, research, and business automation
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Graduate Student Committee. Association for Business Communication, October 2025-Present.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Generative AI Research Group Member, Advised by Carol Chapelle, Iowa State University, Fall 2025-Present.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Guest Lecturer: AI and Writing Course, Abram Anders, Iowa State University, Fall 2024.</span>
+                </li>
+                <li class="flex gap-4 text-sm font-normal text-[#00303F] leading-relaxed">
+                    <span class="text-[#7A9D96] mt-0.5">•</span>
+                    <span>Phorum Committee. Rhetoric and Professional Communication, Iowa State University, 2023-Present.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Graduate Coursework -->
+        <section class="flex flex-col gap-8 border-t border-[#CAE4DB]/40 pt-16">
+            <h2 class="text-3xl font-medium tracking-tight text-[#00303F] flex items-center gap-3">
+                <iconify-icon icon="solar:book-bookmark-linear" class="text-2xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                Graduate Coursework
+            </h2>
+            <div class="flex flex-wrap gap-3">
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Rhetoric and Professional Communication</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Professional Communication Theory</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Visual Rhetoric in Professional Communication</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Teaching Multimodal Composition</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Advanced Learning Environment Design</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Theories of Learning</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">College Teaching</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Cultural &amp; Critical Theories of Comm</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Seminar in Rhetorical Theory</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">History of Rhetorical Theory</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Qualitative Research Methods</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Seminar in Applied Linguistics</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">User Experience Architecture &amp; Testing</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">Rhetorical Analysis Research Methods</span>
+                <span class="px-4 py-2 rounded-full border border-[#CAE4DB] text-sm font-medium text-[#00303F] shadow-sm bg-white">AI and Writing</span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Main Content Layout: Q&A View -->
+    <main id="qa-view" class="hidden md:px-12 md:py-24 flex flex-col w-full max-w-4xl mr-auto ml-auto pt-16 pr-6 pb-16 pl-6 gap-x-24 gap-y-16 transition-opacity duration-300">
+        
+        <section class="flex flex-col gap-8">
+            <div class="flex flex-col gap-3">
+                <h1 class="text-4xl md:text-5xl font-semibold tracking-tighter text-[#00303F]">Frequently Asked Questions</h1>
+                <p class="text-lg md:text-xl font-normal tracking-tight text-[#7A9D96] max-w-2xl">
+                    Common inquiries regarding my experience, technical skills, and collaboration workflow.
+                </p>
+            </div>
+        </section>
+
+        <!-- AI Chat Interface (Moved to top of Q&A section) -->
+        <section class="flex flex-col gap-4 border-t border-[#CAE4DB]/40 pt-8 w-full">
+            <div class="flex items-center justify-between mb-2">
+                <h2 class="text-xl font-medium tracking-tight text-[#00303F] flex items-center gap-2">
+                    <iconify-icon icon="solar:chat-round-line-linear" class="text-xl text-[#CAE4DB]" style="color: rgb(122, 157, 150);"></iconify-icon>
+                    Ask about my experience
+                </h2>
+                <span class="text-xs font-medium bg-[#CAE4DB]/20 text-[#7A9D96] px-2 py-1 rounded-full">AI Assistant</span>
+            </div>
+            
+            <div class="w-full border border-[#CAE4DB]/40 rounded-2xl shadow-sm bg-white overflow-hidden flex flex-col h-[450px]">
+                <!-- Chat History Window -->
+                <div id="chat-messages" class="flex-1 overflow-y-auto no-scrollbar p-6 flex flex-col gap-5 bg-[#fafcfb]">
+                    <!-- Initial Greeting -->
+                    <div class="flex flex-col gap-1 w-full chat-message">
+                        <span class="text-xs font-medium text-[#7A9D96] ml-1">Haley's AI</span>
+                        <div class="bg-white border border-[#CAE4DB]/40 text-[#00303F] rounded-2xl rounded-tl-sm px-4 py-3 max-w-[85%] self-start text-sm shadow-sm leading-relaxed">
+                            Hi! I'm an AI assistant trained on Haley's resume and portfolio. You can ask me about her education, work experience, projects, skills, or contact info. How can I help?
+                        </div>
+                    </div>
+                    
+                    <!-- Typing Indicator (Hidden by default) -->
+                    <div id="typing-indicator" class="hidden flex-col gap-1 w-full chat-message">
+                        <span class="text-xs font-medium text-[#7A9D96] ml-1">Haley's AI is typing</span>
+                        <div class="bg-white border border-[#CAE4DB]/40 rounded-2xl rounded-tl-sm px-4 py-4 max-w-fit self-start shadow-sm flex gap-1.5 items-center">
+                            <div class="w-1.5 h-1.5 bg-[#7A9D96] rounded-full typing-dot"></div>
+                            <div class="w-1.5 h-1.5 bg-[#7A9D96] rounded-full typing-dot"></div>
+                            <div class="w-1.5 h-1.5 bg-[#7A9D96] rounded-full typing-dot"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Area -->
+                <div class="p-3 border-t border-[#CAE4DB]/40 bg-white">
+                    <div class="flex gap-2 items-end bg-[#fafcfb] border border-[#CAE4DB]/40 rounded-xl pr-2 pl-4 py-2 focus-within:ring-1 focus-within:ring-[#7A9D96] transition-all">
+                        <textarea id="chat-input" rows="1" class="w-full max-h-[120px] bg-transparent outline-none text-sm text-[#00303F] placeholder:text-[#7A9D96]/60 resize-none py-1.5" placeholder="Ask about a project, skill, or experience..."></textarea>
+                        <button id="chat-send" disabled="" class="p-2 mb-0.5 rounded-lg bg-[#00303F] text-white flex items-center justify-center shrink-0 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-[#00303F]/90 transition-all">
+                            <iconify-icon icon="solar:arrow-up-linear" class="text-lg"></iconify-icon>
+                        </button>
+                    </div>
+                    <div class="text-center mt-2">
+                        <span class="text-[10px] text-[#7A9D96]">Press Enter to send. Responses are based solely on portfolio data.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="flex flex-col w-full pt-8">
+            <!-- FAQ Items -->
+            <div class="flex flex-col w-full accordion-wrapper">
+                
+                <div class="border-b border-[#CAE4DB]/40 border-t group">
+                    <button class="accordion-btn flex justify-between items-center w-full py-5 text-left font-medium text-[#00303F] hover:text-[#7A9D96] transition-colors focus:outline-none group">
+                        <span class="text-base md:text-lg tracking-tight">What primary services and consulting do you offer?</span>
+                        <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-[#7A9D96] transition-transform duration-300"></iconify-icon>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 opacity-0 px-2">
+                        <p class="text-sm font-normal text-[#00303F] leading-relaxed pb-6">
+                            I specialize in Learner Experience Design (LXD), AI literacy workshops, curriculum development, and human-centered design consulting for academic and non-profit sectors. My primary goal is bridging the gap between emerging AI tools and pedagogical effectiveness, ensuring technologies are implemented ethically to support student and organizational growth.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-b border-[#CAE4DB]/40 group">
+                    <button class="accordion-btn flex justify-between items-center w-full py-5 text-left font-medium text-[#00303F] hover:text-[#7A9D96] transition-colors focus:outline-none">
+                        <span class="text-base md:text-lg tracking-tight">How many years of professional experience do you have?</span>
+                        <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-[#7A9D96] transition-transform duration-300"></iconify-icon>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 opacity-0 px-2">
+                        <p class="text-sm font-normal text-[#00303F] leading-relaxed pb-6">
+                            I have over 5 years of experience working within higher education and instructional environments. Since 2021, I have served as an Instructor of Record, Educator, and Researcher across multiple institutions, including Iowa State University, Columbia University, and South Dakota State University.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-b border-[#CAE4DB]/40 group">
+                    <button class="accordion-btn flex justify-between items-center w-full py-5 text-left font-medium text-[#00303F] hover:text-[#7A9D96] transition-colors focus:outline-none">
+                        <span class="text-base md:text-lg tracking-tight">Which technologies and platforms do you primarily utilize?</span>
+                        <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-[#7A9D96] transition-transform duration-300"></iconify-icon>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 opacity-0 px-2">
+                        <p class="text-sm font-normal text-[#00303F] leading-relaxed pb-6">
+                            I am well-versed in prompt engineering methodologies (such as the TRACI framework) and have extensive hands-on experience building custom agentic AI systems utilizing the OpenAI API, Claude API, and Model Context Protocol (MCP). I also integrate specialized tools like Microsoft Teams' Speaker Coach and various Generative AI platforms into everyday workflow and pedagogical assessment.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-b border-[#CAE4DB]/40 group">
+                    <button class="accordion-btn flex justify-between items-center w-full py-5 text-left font-medium text-[#00303F] hover:text-[#7A9D96] transition-colors focus:outline-none">
+                        <span class="text-base md:text-lg tracking-tight">What industries do you typically collaborate with?</span>
+                        <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-[#7A9D96] transition-transform duration-300"></iconify-icon>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 opacity-0 px-2">
+                        <p class="text-sm font-normal text-[#00303F] leading-relaxed pb-6">
+                            My core expertise lies in Higher Education and Educational Technology (EdTech). Furthermore, I regularly collaborate with non-profit organizations (such as the United Way) to consult on leveraging AI within their operational workflows, analyzing ease-of-use and perceived usefulness using the Technology Acceptance Model (TAM).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-b border-[#CAE4DB]/40 group">
+                    <button class="accordion-btn flex justify-between items-center w-full py-5 text-left font-medium text-[#00303F] hover:text-[#7A9D96] transition-colors focus:outline-none">
+                        <span class="text-base md:text-lg tracking-tight">What is your project approach and workflow?</span>
+                        <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-[#7A9D96] transition-transform duration-300"></iconify-icon>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 opacity-0 px-2">
+                        <p class="text-sm font-normal text-[#00303F] leading-relaxed pb-6">
+                            I take a heavily human-centered, iterative approach to project design. I begin by assessing user needs and baseline literacies, developing scaffolded frameworks, and creating hands-on participatory exercises (such as metaphorical learning or design hackathons). I then utilize qualitative research methods and TAM metrics to analyze the outcomes and refine the strategy for future execution.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-b border-[#CAE4DB]/40 group">
+                    <button class="accordion-btn flex justify-between items-center w-full py-5 text-left font-medium text-[#00303F] hover:text-[#7A9D96] transition-colors focus:outline-none">
+                        <span class="text-base md:text-lg tracking-tight">What is your current availability for collaborations?</span>
+                        <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-[#7A9D96] transition-transform duration-300"></iconify-icon>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 opacity-0 px-2">
+                        <p class="text-sm font-normal text-[#00303F] leading-relaxed pb-6">
+                            I am continuously engaged as a Graduate Research Assistant and Instructor of Record at ISU. However, I am open to specialized consulting, guest lecturing, or workshop facilitation opportunities, particularly looking ahead to the Summer and Fall of 2026. Please reach out to discuss timelines.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-b border-[#CAE4DB]/40 group">
+                    <button class="accordion-btn flex justify-between items-center w-full py-5 text-left font-medium text-[#00303F] hover:text-[#7A9D96] transition-colors focus:outline-none">
+                        <span class="text-base md:text-lg tracking-tight">How do you structure your collaboration and communication style?</span>
+                        <iconify-icon icon="solar:alt-arrow-down-linear" class="text-xl text-[#7A9D96] transition-transform duration-300"></iconify-icon>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 opacity-0 px-2">
+                        <p class="text-sm font-normal text-[#00303F] leading-relaxed pb-6">
+                            I prefer highly communicative and deeply integrated collaborations. Whether working with interdisciplinary faculty on hackathons, non-profit directors, or students, I prioritize clear deliverables, transparency in AI deployment, and fostering environments where all stakeholders feel empowered to experiment and provide feedback.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        /* ========================
+           TAB SWITCHING LOGIC 
+        ======================== */
+        function switchTab(tabId) {
+            const portfolioView = document.getElementById('portfolio-view');
+            const qaView = document.getElementById('qa-view');
+            const navPortfolio = document.getElementById('nav-portfolio');
+            const navQa = document.getElementById('nav-qa');
+
+            if (tabId === 'portfolio') {
+                portfolioView.classList.remove('hidden');
+                qaView.classList.add('hidden');
+                
+                navPortfolio.classList.replace('text-[#7A9D96]', 'text-[#00303F]');
+                navPortfolio.classList.replace('font-medium', 'font-semibold');
+                navQa.classList.replace('text-[#00303F]', 'text-[#7A9D96]');
+                navQa.classList.replace('font-semibold', 'font-medium');
+            } else {
+                qaView.classList.remove('hidden');
+                portfolioView.classList.add('hidden');
+                
+                navQa.classList.replace('text-[#7A9D96]', 'text-[#00303F]');
+                navQa.classList.replace('font-medium', 'font-semibold');
+                navPortfolio.classList.replace('text-[#00303F]', 'text-[#7A9D96]');
+                navPortfolio.classList.replace('font-semibold', 'font-medium');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /* ========================
+           ACCORDION LOGIC
+        ======================== */
+        document.querySelectorAll('.accordion-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('iconify-icon');
+                const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+                // Close all other accordions
+                document.querySelectorAll('.accordion-content').forEach(c => {
+                    c.style.maxHeight = '0px';
+                    c.style.opacity = '0';
+                    c.style.paddingTop = '0px';
+                });
+                document.querySelectorAll('.accordion-btn iconify-icon').forEach(i => {
+                    i.style.transform = 'rotate(0deg)';
+                });
+
+                // Toggle clicked accordion
+                if (!isOpen) {
+                    content.style.maxHeight = content.scrollHeight + 30 + 'px';
+                    content.style.opacity = '1';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        /* ========================
+           CHATBOT LOGIC 
+        ======================== */
+        const chatInput = document.getElementById('chat-input');
+        const sendBtn = document.getElementById('chat-send');
+        const chatMessages = document.getElementById('chat-messages');
+        const typingIndicator = document.getElementById('typing-indicator');
+
+        // Auto-resize input
+        chatInput.addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = (this.scrollHeight) + 'px';
+            if(this.value.trim() === '') {
+                this.style.height = 'auto';
+            }
+            
+            sendBtn.disabled = this.value.trim() === '';
+        });
+
+        chatInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                handleSend();
+            }
+        });
+
+        sendBtn.addEventListener('click', handleSend);
+
+        function handleSend() {
+            const text = chatInput.value.trim();
+            if (!text) return;
+
+            // Render User Message
+            renderMessage(text, 'user');
+            
+            // Reset input
+            chatInput.value = '';
+            chatInput.style.height = 'auto';
+            sendBtn.disabled = true;
+
+            // Show typing indicator
+            chatMessages.appendChild(typingIndicator);
+            typingIndicator.classList.remove('hidden');
+            typingIndicator.classList.add('flex');
+            scrollToBottom();
+
+            // Simulate Network Delay & Bot Response
+            setTimeout(() => {
+                typingIndicator.classList.remove('flex');
+                typingIndicator.classList.add('hidden');
+                
+                const botResponse = generateBotResponse(text);
+                renderMessage(botResponse, 'bot');
+            }, 800 + Math.random() * 1000);
+        }
+
+        function renderMessage(text, sender) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'flex flex-col gap-1 w-full chat-message';
+            
+            if (sender === 'user') {
+                wrapper.innerHTML = `
+                    <span class="text-xs font-medium text-[#7A9D96] mr-1 self-end">You</span>
+                    <div class="bg-[#00303F] text-white rounded-2xl rounded-tr-sm px-4 py-3 max-w-[85%] self-end text-sm shadow-sm leading-relaxed">
+                        ${text.replace(/\n/g, '<br>')}
+                    </div>
+                `;
+            } else {
+                wrapper.innerHTML = `
+                    <span class="text-xs font-medium text-[#7A9D96] ml-1">Haley's AI</span>
+                    <div class="bg-white border border-[#CAE4DB]/40 text-[#00303F] rounded-2xl rounded-tl-sm px-4 py-3 max-w-[85%] self-start text-sm shadow-sm leading-relaxed">
+                        ${text}
+                    </div>
+                `;
+            }
+            
+            chatMessages.insertBefore(wrapper, typingIndicator);
+            scrollToBottom();
+        }
+
+        function scrollToBottom() {
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Knowledge Base Logic
+        function generateBotResponse(query) {
+            const q = query.toLowerCase();
+            
+            if (q.includes('education') || q.includes('degree') || q.includes('university') || q.includes('phd') || q.includes('college')) {
+                return `<ul class="flex flex-col gap-2">
+                    <li>• <b>Iowa State University</b>: PhD in Rhetoric & Professional Comm. (Present)</li>
+                    <li>• <b>South Dakota State University</b>: MA in English (2020-2022)</li>
+                    <li>• <b>Colgate University</b>: BA in Sociology & English (2016-2020)</li>
+                </ul>`;
+            }
+            if (q.includes('experience') || q.includes('work') || q.includes('job') || q.includes('teach') || q.includes('instructor')) {
+                return `Here is an overview of my experience:<br><br>
+                <ul class="flex flex-col gap-2">
+                    <li>• <b>ISU</b>: Graduate Research Assistant & Instructor of Record (2023-Present)</li>
+                    <li>• <b>Columbia University</b>: Pre-College Instructor (Summer 2026)</li>
+                    <li>• <b>St. John's Prep</b>: Educator (2022-2023)</li>
+                    <li>• <b>SDSU</b>: Instructor of Record (2021-2022)</li>
+                </ul>`;
+            }
+            if (q.includes('project') || q.includes('hackathon') || q.includes('portfolio') || q.includes('united way') || q.includes('challenge')) {
+                return `I've worked on several key applied AI projects:<br><br>
+                <ul class="flex flex-col gap-2">
+                    <li>• <b>Applied AI Challenge (ISU)</b>: Co-designed an interdisciplinary design hackathon for 35 students focusing on AI solutions.</li>
+                    <li>• <b>First Scholars Workshop</b>: Facilitated interactive generative AI sessions for first-gen college students.</li>
+                    <li>• <b>United Way Consultation</b>: Helping non-profits integrate ethical AI within their operations and measuring impact via TAM.</li>
+                </ul>`;
+            }
+            if (q.includes('skill') || q.includes('tech') || q.includes('tool') || q.includes('research') || q.includes('interest')) {
+                return `My research and teaching interests include:<br>
+                • Learner Experience Design (LXD)<br>
+                • AI Literacies & AI in Writing<br>
+                • Human-centered Design & UX for student support<br>
+                • Ethical AI in Education<br>
+                • Prompt Engineering & Custom Agentic systems`;
+            }
+            if (q.includes('contact') || q.includes('email') || q.includes('phone') || q.includes('reach') || q.includes('hire')) {
+                return `You can reach me directly at <b>hgreer@iastate.edu</b> or by phone at <b>(774)-286-0077</b>. I am currently based in Ankeny, IA.`;
+            }
+            if (q.includes('basketball') || q.includes('sports') || q.includes('athlete')) {
+                return `I was a fully funded women's basketball Division 1 student-athlete during my time at both Colgate University and South Dakota State University! I have also presented research on the intersection of communication, academia, and student-athletes.`;
+            }
+            if (q.includes('service') || q.includes('consult') || q.includes('offer')) {
+                return `I offer services in:<br>
+                • Learner Experience Design (LXD) consulting<br>
+                • AI literacy workshops & curriculum development<br>
+                • Non-profit AI workflow integration<br>
+                Check the <b>Q&A tab</b> in the top right for more details on my consulting approach!`;
+            }
+            if (q.includes('hello') || q.includes('hi ') || q.includes('hey')) {
+                return `Hello! How can I help you learn more about Haley's background or experience today?`;
+            }
+
+            // Fallback
+            return "I don’t see that information listed here, but feel free to contact me directly at hgreer@iastate.edu.";
+        }
+    </script>
+
+</body></html>
